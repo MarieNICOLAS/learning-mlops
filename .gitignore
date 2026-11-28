@@ -223,3 +223,7 @@ __marimo__/
 .streamlit/secrets.toml
 
 data/
+.ipynb_checkpoints/
+mlflow.db
+mlruns/
+mlartifacts/
