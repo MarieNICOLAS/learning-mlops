@@ -1,0 +1,25 @@
+artifact_path: mlflow-artifacts:/1/models/m-062212d157bc40ab8e70d4fbdf9ebe7e/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.12.16
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.9.1
+    skops_trusted_types:
+    - xgboost.core.Booster
+    - xgboost.sklearn.XGBRegressor
+mlflow_version: 3.18.0
+model_id: m-062212d157bc40ab8e70d4fbdf9ebe7e
+model_size_bytes: 591376
+model_uuid: m-062212d157bc40ab8e70d4fbdf9ebe7e
+prompts: null
+run_id: 8bd4db97c2d545a7922fb88d02cd0f05
+utc_time_created: '2026-11-28 12:54:47.013988'
